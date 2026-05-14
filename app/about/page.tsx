@@ -72,6 +72,41 @@ export default function About() {
                     </p>
                 </div>
             </section>
+         
+         {/* --- WORK EXPERIENCE --- */}
+            <section>
+                <h2 className="text-xl font-bold text-lime-600 mb-6 uppercase tracking-tight">
+                    Experience
+                </h2>
+                <div className="border-l border-gray-200 pl-6 space-y-8">
+                    <ExperienceItem
+                        title="Cybersecurity Intern"
+                        company="Devsinc"
+                        date="Aug 2025 – Nov 2025"
+                        bullets={[
+                            "Performed end-to-end VAPT and identified security flaws and two critical vulnerabilities including File Upload and XSS.",
+                            "Conducted manual and automated testing using Burp Suite Pro and OWASP ZAP to ensure PCI DSS compliance.",
+                            "Assisted in preparing vulnerability assessment reports, participated in re-testing to validate client remediations.",
+                            "Delved into cloud attack surface review, topology mapping and completed AWS S3 Enumeration Basics at Pwned Labs.",
+                        ]}
+                    />
+                </div>
+
+               <div className="border-l border-gray-200 pl-6 space-y-8">
+                    <ExperienceItem
+                        title="Independent Penetration Tester & Security Researcher"
+                        company="Self-employed"
+                        date="June 2024 – Present"
+                        bullets={[
+                            "Conducting continuous offensive security research, lab-based pentesting, and certification-aligned engagements outside of formal employment.",
+                            "Completed the eWPTX (Web Application Penetration Tester eXtreme) practical examination, an 18-hour engagement focused on API pentesting, SQLi, Insecure Deserialization, JWT Manipulation.",
+                            "Cleared eJPT (Junior Penetration Tester) certification, a 48-hour engagement focused on network, host-based and basic web application pentesting and vulnerability assessment.",
+                            "Developing security assesment findings report of my Final Year Project according to industry practices.",
+                        ]}
+                    />
+                </div>
+
+            </section>
 
             {/* --- CERTIFICATIONS --- */}
             <section>
@@ -111,25 +146,7 @@ export default function About() {
                 </ul>
             </section>
 
-            {/* --- WORK EXPERIENCE --- */}
-            <section>
-                <h2 className="text-xl font-bold text-lime-600 mb-6 uppercase tracking-tight">
-                    Experience
-                </h2>
-                <div className="border-l border-gray-200 pl-6 space-y-8">
-                    <ExperienceItem
-                        title="Cybersecurity Intern"
-                        company="Devsinc"
-                        date="Aug 2025 – Nov 2025"
-                        bullets={[
-                            "Performed end-to-end VAPT and identified security flaws and two critical vulnerabilities including File Upload and XSS.",
-                            "Conducted manual and automated testing using Burp Suite Pro and OWASP ZAP to ensure PCI DSS compliance.",
-                            "Assisted in preparing vulnerability assessment reports, participated in re-testing to validate client remediations.",
-                            "Delved into cloud attack surface review, topology mapping and completed AWS S3 Enumeration Basics at Pwned Labs.",
-                        ]}
-                    />
-                </div>
-            </section>
+            
 
             {/* --- EDUCATION --- */}
             <section>
@@ -138,7 +155,6 @@ export default function About() {
                 </h2>
                 <p className="text-black font-bold">B.Sc. Computer Engineering</p>
                 <p className="text-sm text-zinc-500">COMSATS University Islamabad (Lahore Campus)</p>
-                <p className="text-sm text-zinc-400">In Progress (Expected June 2026)</p>
             </section>
         </div>
     );

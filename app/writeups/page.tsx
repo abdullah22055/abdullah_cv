@@ -70,7 +70,7 @@ export default function Writeups() {
       desc: "Final Year Project - Research and pentesting of a storage system integrating APIs and behavior-based IDS.",
       details: [
         "NLP-based semantic search",
-        "Professional Pentest Report scoping AI models",
+        "Professional Pentest Report scoping APIs and AI models",
       ],
       url: "https://drive.google.com/file/d/1AFAeEXFhTE0EKciq0eLLn4-HJ-WdscGu/view?usp=drive_link",
     },
@@ -135,7 +135,7 @@ export default function Writeups() {
             <div className="h-px flex-1 bg-zinc-100" />
           </div>
           <a
-            href="https://github.com/abdullah22055/AWS-S3-Basics-Enumeration"
+            href="https://github.com/abdullah22055/AWS-S3-Basics-Enumeration-/blob/main/S3_Basics_%26_Enum.md"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-lime-600 transition-colors group"
@@ -159,7 +159,7 @@ export default function Writeups() {
             <div className="h-px flex-1 bg-zinc-100" />
           </div>
           <a
-            href="https://github.com/abdullah22055/OOB-SQLi-Case-Study"
+            href="https://github.com/abdullah22055/OOB-SQLi-Case-Study-/blob/main/OOB-SQLi-PENTEST-Case-Study.md"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-lime-600 transition-colors group"
@@ -183,7 +183,7 @@ export default function Writeups() {
             <div className="h-px flex-1 bg-zinc-100" />
           </div>
           <a
-            href="https://github.com/abdullah22055/JWT-PoC"
+            href="https://github.com/abdullah22055/JWT-PoC/blob/main/JSON%20Web%20Tokens%20(JWT).md"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-lime-600 transition-colors group"

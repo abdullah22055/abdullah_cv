@@ -20,28 +20,28 @@ export default function Certifications() {
       issuer: "eLearnSecurity",
       image: "/certificates/eWPTX.jpeg",
       description:
-        "Advanced web application security certification covering complex exploitation techniques, API testing, and modern web vulnerabilities.",
+        "Advanced web application Pentesting certification covering complex exploitation techniques, OWASP Top 10, API testing, and modern web vulnerabilities.",
     },
     {
       title: "eJPT - eLearnSecurity Junior Penetration Tester",
       issuer: "eLearnSecurity",
       image: "/certificates/eJPT.jpeg",
       description:
-        "Practical penetration testing certification demonstrating skills in network security, web application testing, and vulnerability assessment.",
+        "Practical penetration testing certification demonstrating skills in network, host-based and web application pentesting and vulnerability assessment.",
     },
     {
       title: "Cyber Security",
       issuer: "Boston Institute of Analytics",
       image: "/certificates/Bia CS.jpeg",
       description:
-        "Advanced certification covering network defense, incident response, and security architecture.",
+        "Hands-on Ethical Hacking bootcamp covering common Windows CVE exploits, portswigger labs, and understanding security architecture.",
     },
     {
       title: "Ethical Hacking",
       issuer: "Boston Institute of Analytics",
       image: "/certificates/Bia EH.jpeg",
       description:
-        "Practical training in penetration testing, vulnerability assessment, and exploit development.",
+        "Hands-on Ethical Hacking bootcamp covering common Windows CVE exploits, portswigger labs, and understanding security architecture.",
     },
     {
       title: "Google Cyber Security",

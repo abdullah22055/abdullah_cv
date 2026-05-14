@@ -20,6 +20,39 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Running with Docker
+
+Docker has specific installation instructions for each operating system. Please refer to the official documentation at https://docker.com/get-started/
+
+Pull the Node.js Docker image:
+
+```bash
+docker pull node:24-slim
+```
+
+Build the Docker image:
+
+```bash
+docker build -t abdullah-cv .
+```
+
+Run the container:
+
+```bash
+docker run -p 3000:3000 abdullah-cv
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+To verify Node.js and npm versions in the container:
+
+```bash
+docker run -it --rm --entrypoint sh node:24-slim
+# Inside the container:
+node -v  # Should print "v24.15.0"
+npm -v   # Should print "11.12.1"
+```
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
